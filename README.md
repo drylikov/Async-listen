@@ -3,6 +3,7 @@
 <a href="https://github.com/drylikov/Async-listen/actions/workflows/ci.yml"><img src="https://github.com/drylikov/Async-listen/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
 <a href="tsconfig.json"><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"></a>
+<a href="https://github.com/drylikov/Async-listen/actions/workflows/ci.yml"><img src="https://github.com/drylikov/Async-listen/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 
 Promisify `server.listen` for your HTTP/HTTPS/TCP server.
 
